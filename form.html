@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="form.js"></script>
+    <a href="form.html"></a>
+</head>
+<body>
+    <form>
+        <fieldset>
+            <legend>inscription</legend>
+            <label>nom</label>
+            <input type="text" id="n"></input><br><br>
+            <label>prenom</label>
+            <input type="text" id="pre"></input><br><br>
+            <label>date naissance</label>
+            <input type="date" id="pre"></input><br><br>
+            <label>classe</label>
+            <select id="c" >
+            <option value="classe">classe</option>
+            <option value="2SI">4SI</option>
+            <option value="3SI">3SI</option>
+            <option value="4SI">2SI</option></select
+          ><br /><br>
+          <label>mot de passe</label>
+          <input type="password" id="mp"></input><br><br>
+          <label>verfier votre mp</label>
+          <input type="password" id="vmp"></input><br><br>
+          <input type="submit" value="envoyer" onclick="verif()"></input>
+          <input type="reset" value="annuler"></input>
+        </fieldset>
+    </form>
+</body>
+</html>
